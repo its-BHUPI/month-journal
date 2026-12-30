@@ -131,3 +131,7 @@
   .mj .mj-spread { --no: 28px; grid-template-columns: minmax(0, 1fr); }
   .mj .mj-page { padding: 28px 14px; }
 }
+.is-phone .mj-modal .mj-set .setting-item-control { flex-wrap: wrap; }
+.is-phone .mj-modal .mj-set input[type="text"]:not(.mj-short) { flex: 1 0 100%; }
+.is-phone .mj-modal .mj-set .mj-short, .is-phone .mj-modal .mj-set select { flex: 1 1 0; width: auto; min-width: 0; }
+.is-phone .mj-modal .mj-set { padding: 12px 0; }
