@@ -1,7 +1,7 @@
 {
   "id": "paper-month-journal",
   "name": "Month Journal",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.7.2",
   "description": "Keep a paper-style monthly journal with one memorable moment a day, habit tracking and small graphs, saved as plain Markdown.",
   "author": "BHUPI",

@@ -135,3 +135,13 @@
 .is-phone .mj-modal .mj-set input[type="text"]:not(.mj-short) { flex: 1 0 100%; }
 .is-phone .mj-modal .mj-set .mj-short, .is-phone .mj-modal .mj-set select { flex: 1 1 0; width: auto; min-width: 0; }
 .is-phone .mj-modal .mj-set { padding: 12px 0; }
+/* two pages side by side in a narrow window: the left one keeps enough room, the graphs give way */
+@container mj (min-width: 780.02px) { .mj .mj-spread { grid-template-columns: minmax(280px, 1fr) minmax(0, calc(var(--no) + var(--marks) * var(--x) + var(--graphs) * 112px + 56px)); } }
+.mj .mj-left { container: mj-left / inline-size; }
+@container mj-left (max-width: 320px) {
+  .mj .mj-left .mj-head { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr; row-gap: 6px; }
+  .mj .mj-left .mj-title { font-size: clamp(20px, 13cqi, 32px); }
+  .mj .mj-focus { justify-self: start; max-width: 100%; padding: 3px 12px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mj .mj-left .mj-sub { align-self: end; }
+  .mj .mj-focus small { display: inline; margin-inline-end: 6px; font-size: 12px; }
+}
